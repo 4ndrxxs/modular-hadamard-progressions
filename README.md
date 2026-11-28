@@ -1,5 +1,7 @@
 # Modular Hadamard orders in arithmetic progressions
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#further-modular-hadamard-results). The related active repository addresses [Kuperberg’s Conjecture 5.1](https://github.com/4ndrxxs/kuperberg-modular-hadamard).
+
 For a fixed positive odd modulus m, when does every arithmetic progression through n contain arbitrarily large orders of modular Hadamard matrices?
 
 ## Theorem
